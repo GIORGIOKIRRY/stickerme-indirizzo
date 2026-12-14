@@ -1,5 +1,5 @@
 {
-  "indirizzo": "https://low-forming-getting-construct.trycloudflare.com",
-  "aggiornato": "2026-12-15 00:42",
-  "nota": "Dove sta il server di StickerMe adesso. L'app lo chiede all'avvio, cosi' si puo' spostare senza rifare l'app."
+  "indirizzo": "https://stickerme.it",
+  "aggiornato": "2026-12-15",
+  "nota": "Dove sta il server di StickerMe. L'app lo chiede all'avvio, cosi' si puo' spostare senza rifare l'app. Dal 14/12/2026 il sito sta su un server vero: questo indirizzo non dovrebbe piu' cambiare, e il tunnel dal Mac e' spento."
 }
